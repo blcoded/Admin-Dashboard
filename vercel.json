@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/airtable/(.*)",
+      "destination": "https://api.airtable.com/v0/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

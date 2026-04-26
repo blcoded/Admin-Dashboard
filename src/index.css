@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-text font-sans antialiased;
+  }
+  
+  /* Custom scrollbar for Bloomberg terminal feel */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-panel border border-border rounded-md shadow-sm;
+  }
+  .data-value {
+    @apply font-mono text-sm tracking-tight;
+  }
+  .label {
+    @apply text-xs font-semibold text-muted uppercase tracking-wider;
+  }
+}
